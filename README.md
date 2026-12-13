@@ -48,6 +48,7 @@ measured honestly.
 
 | Project | What it is |
 |---|---|
+| [ChessBot](https://github.com/Pankaj837/ChessBot) | Pure-Python chess engine (alpha-beta + PVS, transposition table, tapered eval) that stays legal under rule variants; every change accepted only via SPRT A/B matches |
 | [AlphabetLauncher](https://github.com/Pankaj837/AlphabetLauncher) | Minimal Android home screen in Kotlin + Jetpack Compose with a curved, finger-following A–Z app index |
 | [ml-nlp-foundations](https://github.com/Pankaj837/ml-nlp-foundations) | My ML/NLP groundwork: TF-IDF by hand, GloVe features, fine-tuning BERT and GPT-2 |
 
