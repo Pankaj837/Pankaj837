@@ -9,7 +9,8 @@ measured honestly.
 - **Scientific ML:** PINNs for forward and inverse PDE problems, physics-constrained generative design, knowledge
   graphs for equipment diagnosis
 - **Applied ML:** multimodal plagiarism and AI-text detection, anomaly detection, TTS frontends, quant research
-- I care about reproducibility: resumable training, verified results, and write-ups that report what didn't work
+- I care about reproducibility: resumable training, verified results, and write-ups that report what didn't work.
+  Every project here has automated tests or checks running in CI, and documents its known limitations.
 
 ---
 
@@ -22,7 +23,7 @@ measured honestly.
 | [LLM](https://github.com/Pankaj837/LLM) | Decoder-only LM stack from scratch: grouped-query attention + KV cache, RoPE with Dynamic NTK / YaRN, byte-level BPE tokenizer, trainer, conditional reward model (team project) | C++/Python tokenizer parity, component-by-component verification |
 | [DiT](https://github.com/Pankaj837/DiT) | Diffusion Transformer trained with Rectified Flow on CIFAR-10, class-conditional with CFG | FID step-count ablation: 44 % FID drop from 1 → 8 steps |
 | [mmdit-rectified-flow](https://github.com/Pankaj837/mmdit-rectified-flow) | Text-to-image latent **MMDiT** (SD3-style) + Rectified Flow, frozen SD-VAE and CLIP | Quantitative test that separates broken conditioning from undertraining |
-| [SOS_CLIP](https://github.com/Pankaj837/SOS_CLIP) | CLIP-style image–text retrieval (ResNet18 + DistilBERT) on Flickr30k | Hard-negative InfoNCE: R@10 0.95 |
+| [SOS_CLIP](https://github.com/Pankaj837/SOS_CLIP) | CLIP-style image–text retrieval (ResNet18 + DistilBERT) on Flickr30k | Hard-negative InfoNCE beats the standard loss on every Recall@K |
 | [gpt-from-scratch](https://github.com/Pankaj837/gpt-from-scratch) | MiniGPT written from scratch in PyTorch, plus NLP and MNIST groundwork | Causal multi-head attention by hand |
 
 **Scientific & physics-informed ML**
@@ -39,10 +40,10 @@ measured honestly.
 |---|---|---|
 | [multimodal-integrity-engine](https://github.com/Pankaj837/multimodal-integrity-engine) | Plagiarism and AI-text detection across PDF, DOCX and video, including cross-modal copying | Pair detection P = R = 1.00; AI-text ROC-AUC 0.94 |
 | [24B0328-tts-bootcamp](https://github.com/Pankaj837/24B0328-tts-bootcamp) | Hindi / Hinglish TTS: text normalization and English-to-Devanagari transliteration for IndicF5 | CER down 73 %, 1.89× faster synthesis |
-| [Summer_Anomaly](https://github.com/Pankaj837/Summer_Anomaly) | Factory sensor anomaly detection on 1.6 M rows with 116 : 1 imbalance | XGBoost + LightGBM + CatBoost blend: F1 0.918 |
+| [Summer_Anomaly](https://github.com/Pankaj837/Summer_Anomaly) | Factory sensor anomaly detection on 1.6 M rows with 116 : 1 imbalance | XGBoost + LightGBM + CatBoost blend: out-of-fold F1 0.918 |
 | [nifty-fall-recovery](https://github.com/Pankaj837/nifty-fall-recovery) | Does NIFTY 50 bounce back after a 2 % fall? Event study with out-of-sample and falsification tests | A rigorously reported negative result |
-| [object-detection-by-yolov5](https://github.com/Pankaj837/object-detection-by-yolov5) | Pedestrian detection (YOLOv5 on MOT17) + DeepSORT tracking | mAP@0.5 0.904 |
-| [RL-in-trading](https://github.com/Pankaj837/RL-in-trading) | Bandits, MDPs and a tabular Q-learning trading agent vs buy-and-hold | — |
+| [object-detection-by-yolov5](https://github.com/Pankaj837/object-detection-by-yolov5) | Pedestrian detection (YOLOv5 on MOT17) + DeepSORT tracking | Stable per-person IDs and trajectories across video |
+| [RL-in-trading](https://github.com/Pankaj837/RL-in-trading) | Bandits, MDPs and a tabular Q-learning trading agent vs buy-and-hold, with an out-of-sample mode | — |
 
 **Software**
 
