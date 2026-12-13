@@ -21,9 +21,9 @@ measured honestly.
 |---|---|---|
 | [LLM](https://github.com/Pankaj837/LLM) | Decoder-only LM stack from scratch: grouped-query attention + KV cache, RoPE with Dynamic NTK / YaRN, byte-level BPE tokenizer, trainer, conditional reward model (team project) | C++/Python tokenizer parity, component-by-component verification |
 | [DiT](https://github.com/Pankaj837/DiT) | Diffusion Transformer trained with Rectified Flow on CIFAR-10, class-conditional with CFG | FID step-count ablation: 44 % FID drop from 1 → 8 steps |
-| [Diffusion-2](https://github.com/Pankaj837/Diffusion-2) | Text-to-image latent **MMDiT** (SD3-style) + Rectified Flow, frozen SD-VAE and CLIP | Quantitative test that separates broken conditioning from undertraining |
+| [mmdit-rectified-flow](https://github.com/Pankaj837/mmdit-rectified-flow) | Text-to-image latent **MMDiT** (SD3-style) + Rectified Flow, frozen SD-VAE and CLIP | Quantitative test that separates broken conditioning from undertraining |
 | [SOS_CLIP](https://github.com/Pankaj837/SOS_CLIP) | CLIP-style image–text retrieval (ResNet18 + DistilBERT) on Flickr30k | Hard-negative InfoNCE: R@10 0.95 |
-| [SOC-Project-](https://github.com/Pankaj837/SOC-Project-) | MiniGPT written from scratch in PyTorch, plus NLP and MNIST groundwork | Causal multi-head attention by hand |
+| [gpt-from-scratch](https://github.com/Pankaj837/gpt-from-scratch) | MiniGPT written from scratch in PyTorch, plus NLP and MNIST groundwork | Causal multi-head attention by hand |
 
 **Scientific & physics-informed ML**
 
