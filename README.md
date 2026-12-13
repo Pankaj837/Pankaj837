@@ -1,19 +1,19 @@
-## Hi, I'm Pankaj Gurjar 👋
+## Hi, I'm Pankaj Gurjar 
 
 **Chemical Engineering undergrad at IIT Bombay** who builds machine-learning systems from first principles:
 diffusion and flow-matching transformers, language models, physics-informed neural networks, and applied ML that is
 measured honestly.
 
-- 🧠 **Generative models & LLMs:** Rectified Flow DiT / MMDiT trained from scratch, a decoder-only LLM stack with GQA
+- **Generative models & LLMs:** Rectified Flow DiT / MMDiT trained from scratch, a decoder-only LLM stack with GQA
   and YaRN context extension
-- ⚗️ **Scientific ML:** PINNs for forward and inverse PDE problems, physics-constrained generative design, knowledge
+- **Scientific ML:** PINNs for forward and inverse PDE problems, physics-constrained generative design, knowledge
   graphs for equipment diagnosis
-- 📊 **Applied ML:** multimodal plagiarism and AI-text detection, anomaly detection, TTS frontends, quant research
-- 🛠️ I care about reproducibility: resumable training, verified results, and write-ups that report what didn't work
+- **Applied ML:** multimodal plagiarism and AI-text detection, anomaly detection, TTS frontends, quant research
+- I care about reproducibility: resumable training, verified results, and write-ups that report what didn't work
 
 ---
 
-### 🚀 Featured projects
+### Featured projects
 
 **Generative models & language models**
 
@@ -54,7 +54,7 @@ measured honestly.
 
 ---
 
-### 🧰 Tech stack
+### Tech stack
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
