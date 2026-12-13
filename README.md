@@ -1,0 +1,72 @@
+## Hi, I'm Pankaj Gurjar 👋
+
+**Chemical Engineering undergrad at IIT Bombay** who builds machine-learning systems from first principles:
+diffusion and flow-matching transformers, language models, physics-informed neural networks, and applied ML that is
+measured honestly.
+
+- 🧠 **Generative models & LLMs:** Rectified Flow DiT / MMDiT trained from scratch, a decoder-only LLM stack with GQA
+  and YaRN context extension
+- ⚗️ **Scientific ML:** PINNs for forward and inverse PDE problems, physics-constrained generative design, knowledge
+  graphs for equipment diagnosis
+- 📊 **Applied ML:** multimodal plagiarism and AI-text detection, anomaly detection, TTS frontends, quant research
+- 🛠️ I care about reproducibility: resumable training, verified results, and write-ups that report what didn't work
+
+---
+
+### 🚀 Featured projects
+
+**Generative models & language models**
+
+| Project | What it is | Highlight |
+|---|---|---|
+| [LLM](https://github.com/Pankaj837/LLM) | Decoder-only LM stack from scratch: grouped-query attention + KV cache, RoPE with Dynamic NTK / YaRN, byte-level BPE tokenizer, trainer, conditional reward model (team project) | C++/Python tokenizer parity, component-by-component verification |
+| [DiT](https://github.com/Pankaj837/DiT) | Diffusion Transformer trained with Rectified Flow on CIFAR-10, class-conditional with CFG | FID step-count ablation: 44 % FID drop from 1 → 8 steps |
+| [Diffusion-2](https://github.com/Pankaj837/Diffusion-2) | Text-to-image latent **MMDiT** (SD3-style) + Rectified Flow, frozen SD-VAE and CLIP | Quantitative test that separates broken conditioning from undertraining |
+| [SOS_CLIP](https://github.com/Pankaj837/SOS_CLIP) | CLIP-style image–text retrieval (ResNet18 + DistilBERT) on Flickr30k | Hard-negative InfoNCE: R@10 0.95 |
+| [SOC-Project-](https://github.com/Pankaj837/SOC-Project-) | MiniGPT written from scratch in PyTorch, plus NLP and MNIST groundwork | Causal multi-head attention by hand |
+
+**Scientific & physics-informed ML**
+
+| Project | What it is | Highlight |
+|---|---|---|
+| [SOC_PINNs](https://github.com/Pankaj837/SOC_PINNs) | PINNs from autograd basics to inverse problems | Burgers' viscosity recovered within 0.64 % from 200 noisy points |
+| [squad1-pinn](https://github.com/Pankaj837/squad1-pinn) | Installable package for physics-constrained generative design: conditioning, DiT generation, hard-constraint projection, PINN training (team project) | Projection that provably lands on the physics manifold |
+| [pump_knowledge_layer](https://github.com/Pankaj837/pump_knowledge_layer) | Centrifugal-pump failure ontology, NetworkX causal graph, physics-based `diagnose_fault()` and GraphRAG grounding for LLM reports | Traceable root-cause diagnosis across 13 fault scenarios |
+
+**Applied ML & data science**
+
+| Project | What it is | Highlight |
+|---|---|---|
+| [multimodal-integrity-engine](https://github.com/Pankaj837/multimodal-integrity-engine) | Plagiarism and AI-text detection across PDF, DOCX and video, including cross-modal copying | Pair detection P = R = 1.00; AI-text ROC-AUC 0.94 |
+| [24B0328-tts-bootcamp](https://github.com/Pankaj837/24B0328-tts-bootcamp) | Hindi / Hinglish TTS: text normalization and English-to-Devanagari transliteration for IndicF5 | CER down 73 %, 1.89× faster synthesis |
+| [Summer_Anomaly](https://github.com/Pankaj837/Summer_Anomaly) | Factory sensor anomaly detection on 1.6 M rows with 116 : 1 imbalance | XGBoost + LightGBM + CatBoost blend: F1 0.918 |
+| [nifty-fall-recovery](https://github.com/Pankaj837/nifty-fall-recovery) | Does NIFTY 50 bounce back after a 2 % fall? Event study with out-of-sample and falsification tests | A rigorously reported negative result |
+| [object-detection-by-yolov5](https://github.com/Pankaj837/object-detection-by-yolov5) | Pedestrian detection (YOLOv5 on MOT17) + DeepSORT tracking | mAP@0.5 0.904 |
+| [RL-in-trading](https://github.com/Pankaj837/RL-in-trading) | Bandits, MDPs and a tabular Q-learning trading agent vs buy-and-hold | — |
+
+**Software**
+
+| Project | What it is |
+|---|---|
+| [AlphabetLauncher](https://github.com/Pankaj837/AlphabetLauncher) | Minimal Android home screen in Kotlin + Jetpack Compose with a curved, finger-following A–Z app index |
+| [ml-nlp-foundations](https://github.com/Pankaj837/ml-nlp-foundations) | My ML/NLP groundwork: TF-IDF by hand, GloVe features, fine-tuning BERT and GPT-2 |
+
+---
+
+### 🧰 Tech stack
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-EB5B00?style=flat-square)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+![NetworkX](https://img.shields.io/badge/NetworkX-2C5BB4?style=flat-square)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=flat-square&logo=kaggle&logoColor=white)
