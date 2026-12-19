@@ -31,7 +31,7 @@ measured honestly.
 | Project | What it is | Highlight |
 |---|---|---|
 | [SOC_PINNs](https://github.com/Pankaj837/SOC_PINNs) | PINNs from autograd basics to inverse problems | Burgers' viscosity recovered within 0.64 % from 200 noisy points |
-| [squad1-pinn](https://github.com/Pankaj837/squad1-pinn) | Installable package for physics-constrained generative design: conditioning, DiT generation, hard-constraint projection, PINN training (team project) | Projection that provably lands on the physics manifold |
+| [squad1-pinn](https://github.com/Pankaj837/squad1-pinn) | Installable package for physics-constrained generative design: conditioning, DiT generation, hard-constraint projection, PINN training (team project) | Gauss-Newton projection that reports the physics residual reached for each design |
 | [pump_knowledge_layer](https://github.com/Pankaj837/pump_knowledge_layer) | Centrifugal-pump failure ontology, NetworkX causal graph, physics-based `diagnose_fault()` and GraphRAG grounding for LLM reports | Traceable root-cause diagnosis across 13 fault scenarios |
 
 **Applied ML & data science**
