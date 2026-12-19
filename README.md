@@ -21,6 +21,7 @@ measured honestly.
 | Project | What it is | Highlight |
 |---|---|---|
 | [LLM](https://github.com/Pankaj837/LLM) | Decoder-only LM stack from scratch: grouped-query attention + KV cache, RoPE with Dynamic NTK / YaRN, byte-level BPE tokenizer, trainer, conditional reward model (team project) | C++/Python tokenizer parity, component-by-component verification |
+| [tinyserve](https://github.com/Pankaj837/tinyserve) | LLM inference engine from scratch in C++/CUDA for Qwen2.5-0.5B: own GPU kernels, KV cache, int8 weights | 138 tokens/s on a laptop RTX 3050 vs 50 for compiled Hugging Face transformers, with matching greedy tokens |
 | [DiT](https://github.com/Pankaj837/DiT) | Diffusion Transformer trained with Rectified Flow on CIFAR-10, class-conditional with CFG | Found and fixed a silent adaLN-Zero init bug, then retrained: FID 174.6 → 38.7 at 50 steps, 46.5 at 8 steps |
 | [mmdit-rectified-flow](https://github.com/Pankaj837/mmdit-rectified-flow) | Text-to-image latent **MMDiT** (SD3-style) + Rectified Flow, frozen SD-VAE and CLIP | Quantitative test that separates broken conditioning from undertraining |
 | [SOS_CLIP](https://github.com/Pankaj837/SOS_CLIP) | CLIP-style image–text retrieval (ResNet18 + DistilBERT) on Flickr30k | Hard-negative InfoNCE beats the standard loss on every Recall@K |
@@ -39,6 +40,8 @@ measured honestly.
 | Project | What it is | Highlight |
 |---|---|---|
 | [multimodal-integrity-engine](https://github.com/Pankaj837/multimodal-integrity-engine) | Plagiarism and AI-text detection across PDF, DOCX and video, including cross-modal copying | Pair detection P = R = 1.00; AI-text ROC-AUC 0.94 |
+| [plantguard](https://github.com/Pankaj837/plantguard) | Fault detection, diagnosis and root-cause hints for a chemical plant (Tennessee Eastman simulation benchmark) | 98.1 % of faulty samples flagged at about 1 % false alarms, vs 85.8 % for plain PCA |
+| [gridcast](https://github.com/Pankaj837/gridcast) | Day-ahead load and solar forecasting on German grid data, with battery planning from the forecasts | Load forecast error 2.65 % MAPE vs 2.93 % for the official grid-operator forecast |
 | [24B0328-tts-bootcamp](https://github.com/Pankaj837/24B0328-tts-bootcamp) | Hindi / Hinglish TTS: text normalization and English-to-Devanagari transliteration for IndicF5 | CER down 73 %, 1.89× faster synthesis |
 | [Summer_Anomaly](https://github.com/Pankaj837/Summer_Anomaly) | Factory sensor anomaly detection on 1.6 M rows with 116 : 1 imbalance | XGBoost + LightGBM + CatBoost blend: out-of-fold macro F1 0.917 |
 | [nifty-fall-recovery](https://github.com/Pankaj837/nifty-fall-recovery) | Does NIFTY 50 bounce back after a 2 % fall? Event study with out-of-sample and falsification tests | A rigorously reported negative result |
