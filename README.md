@@ -40,7 +40,7 @@ measured honestly.
 |---|---|---|
 | [multimodal-integrity-engine](https://github.com/Pankaj837/multimodal-integrity-engine) | Plagiarism and AI-text detection across PDF, DOCX and video, including cross-modal copying | Pair detection P = R = 1.00; AI-text ROC-AUC 0.94 |
 | [24B0328-tts-bootcamp](https://github.com/Pankaj837/24B0328-tts-bootcamp) | Hindi / Hinglish TTS: text normalization and English-to-Devanagari transliteration for IndicF5 | CER down 73 %, 1.89× faster synthesis |
-| [Summer_Anomaly](https://github.com/Pankaj837/Summer_Anomaly) | Factory sensor anomaly detection on 1.6 M rows with 116 : 1 imbalance | XGBoost + LightGBM + CatBoost blend: out-of-fold F1 0.918 |
+| [Summer_Anomaly](https://github.com/Pankaj837/Summer_Anomaly) | Factory sensor anomaly detection on 1.6 M rows with 116 : 1 imbalance | XGBoost + LightGBM + CatBoost blend: out-of-fold macro F1 0.917 |
 | [nifty-fall-recovery](https://github.com/Pankaj837/nifty-fall-recovery) | Does NIFTY 50 bounce back after a 2 % fall? Event study with out-of-sample and falsification tests | A rigorously reported negative result |
 | [object-detection-by-yolov5](https://github.com/Pankaj837/object-detection-by-yolov5) | Pedestrian detection (YOLOv5 on MOT17) + DeepSORT tracking | Stable per-person IDs and trajectories across video |
 | [RL-in-trading](https://github.com/Pankaj837/RL-in-trading) | Bandits, MDPs and a tabular Q-learning trading agent vs buy-and-hold, with an out-of-sample mode | — |
