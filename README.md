@@ -21,7 +21,7 @@ measured honestly.
 | Project | What it is | Highlight |
 |---|---|---|
 | [LLM](https://github.com/Pankaj837/LLM) | Decoder-only LM stack from scratch: grouped-query attention + KV cache, RoPE with Dynamic NTK / YaRN, byte-level BPE tokenizer, trainer, conditional reward model (team project) | C++/Python tokenizer parity, component-by-component verification |
-| [DiT](https://github.com/Pankaj837/DiT) | Diffusion Transformer trained with Rectified Flow on CIFAR-10, class-conditional with CFG | FID step-count ablation: 44 % FID drop from 1 → 8 steps |
+| [DiT](https://github.com/Pankaj837/DiT) | Diffusion Transformer trained with Rectified Flow on CIFAR-10, class-conditional with CFG | Found and fixed a silent adaLN-Zero init bug, then retrained: FID 174.6 → 38.7 at 50 steps, 46.5 at 8 steps |
 | [mmdit-rectified-flow](https://github.com/Pankaj837/mmdit-rectified-flow) | Text-to-image latent **MMDiT** (SD3-style) + Rectified Flow, frozen SD-VAE and CLIP | Quantitative test that separates broken conditioning from undertraining |
 | [SOS_CLIP](https://github.com/Pankaj837/SOS_CLIP) | CLIP-style image–text retrieval (ResNet18 + DistilBERT) on Flickr30k | Hard-negative InfoNCE beats the standard loss on every Recall@K |
 | [gpt-from-scratch](https://github.com/Pankaj837/gpt-from-scratch) | MiniGPT written from scratch in PyTorch, plus NLP and MNIST groundwork | Causal multi-head attention by hand |
