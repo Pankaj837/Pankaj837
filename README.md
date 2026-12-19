@@ -24,14 +24,14 @@ measured honestly.
 | [tinyserve](https://github.com/Pankaj837/tinyserve) | LLM inference engine from scratch in C++/CUDA for Qwen2.5-0.5B: own GPU kernels, KV cache, int8 weights | 138 tokens/s on a laptop RTX 3050 vs 50 for compiled Hugging Face transformers, with matching greedy tokens |
 | [DiT](https://github.com/Pankaj837/DiT) | Diffusion Transformer trained with Rectified Flow on CIFAR-10, class-conditional with CFG | Found and fixed a silent adaLN-Zero init bug, then retrained: FID 174.6 → 38.7 at 50 steps, 46.5 at 8 steps |
 | [mmdit-rectified-flow](https://github.com/Pankaj837/mmdit-rectified-flow) | Text-to-image latent **MMDiT** (SD3-style) + Rectified Flow, frozen SD-VAE and CLIP | Quantitative test that separates broken conditioning from undertraining |
-| [SOS_CLIP](https://github.com/Pankaj837/SOS_CLIP) | CLIP-style image–text retrieval (ResNet18 + DistilBERT) on Flickr30k | Hard-negative InfoNCE beats the standard loss on every Recall@K |
+| [SOS_CLIP](https://github.com/Pankaj837/SOS_CLIP) | CLIP-style image–text retrieval (ResNet18 + DistilBERT) on Flickr30k | Four variants compared; hard-negative InfoNCE scored highest on every Recall@K (with 3 extra epochs, on training images) |
 | [gpt-from-scratch](https://github.com/Pankaj837/gpt-from-scratch) | MiniGPT written from scratch in PyTorch, plus NLP and MNIST groundwork | Causal multi-head attention by hand |
 
 **Scientific & physics-informed ML**
 
 | Project | What it is | Highlight |
 |---|---|---|
-| [SOC_PINNs](https://github.com/Pankaj837/SOC_PINNs) | PINNs from autograd basics to inverse problems | Burgers' viscosity recovered within 0.64 % from 200 noisy points |
+| [SOC_PINNs](https://github.com/Pankaj837/SOC_PINNs) | PINNs from autograd basics to inverse problems | Burgers' viscosity recovered within 0.64 % from 200 clean points, and within 4 % at 10 % noise |
 | [squad1-pinn](https://github.com/Pankaj837/squad1-pinn) | Installable package for physics-constrained generative design: conditioning, DiT generation, hard-constraint projection, PINN training (team project) | Gauss-Newton projection that reports the physics residual reached for each design |
 | [pump_knowledge_layer](https://github.com/Pankaj837/pump_knowledge_layer) | Centrifugal-pump failure ontology, NetworkX causal graph, physics-based `diagnose_fault()` and GraphRAG grounding for LLM reports | Traceable root-cause diagnosis across 13 fault scenarios |
 
