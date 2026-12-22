@@ -49,7 +49,7 @@ measured honestly.
 | [Summer_Anomaly](https://github.com/Pankaj837/Summer_Anomaly) | Factory sensor anomaly detection on 1.6 M rows with 116 : 1 imbalance | XGBoost + LightGBM + CatBoost blend: out-of-fold macro F1 0.917 |
 | [nifty-fall-recovery](https://github.com/Pankaj837/nifty-fall-recovery) | Does NIFTY 50 bounce back after a 2 % fall? Event study with out-of-sample and falsification tests | A rigorously reported negative result |
 | [object-detection-by-yolov5](https://github.com/Pankaj837/object-detection-by-yolov5) | Pedestrian detection (YOLOv5 on MOT17) + DeepSORT tracking | Stable per-person IDs and trajectories across video |
-| [RL-in-trading](https://github.com/Pankaj837/RL-in-trading) | Bandits, MDPs and a tabular Q-learning trading agent vs buy-and-hold, with an out-of-sample mode | — |
+| [RL-in-trading](https://github.com/Pankaj837/RL-in-trading) | Bandits, MDPs and a tabular Q-learning trading agent, tested walk-forward on five stocks over 2012-2025 | Agent +4.6% a year, buy-and-hold +19.2% |
 
 **Software**
 
