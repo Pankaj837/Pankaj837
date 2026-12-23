@@ -25,7 +25,7 @@ measured honestly.
 | [DiT](https://github.com/Pankaj837/DiT) | Diffusion Transformer trained with Rectified Flow on CIFAR-10, class-conditional with CFG | Found and fixed a silent adaLN-Zero init bug, then retrained: FID 174.6 → 38.7 at 50 steps, 46.5 at 8 steps |
 | [mmdit-rectified-flow](https://github.com/Pankaj837/mmdit-rectified-flow) | Text-to-image latent **MMDiT** (SD3-style) + Rectified Flow, frozen SD-VAE and CLIP | Diagnostics that separate broken conditioning, too little data and memorized training images |
 | [SOS_CLIP](https://github.com/Pankaj837/SOS_CLIP) | CLIP-style image–text retrieval (ResNet18 + DistilBERT) on Flickr30k | Four variants compared; hard-negative InfoNCE scored highest on every Recall@K (with 3 extra epochs, on training images) |
-| [gpt-from-scratch](https://github.com/Pankaj837/gpt-from-scratch) | MiniGPT written from scratch in PyTorch, plus NLP and MNIST groundwork | Causal multi-head attention by hand |
+| [gpt-from-scratch](https://github.com/Pankaj837/gpt-from-scratch) | MiniGPT written from scratch in PyTorch, plus NLP and MNIST groundwork | Held-out loss 1.52 nats per character on Tiny Shakespeare, vs 1.67 for a character-count model |
 
 **Scientific & physics-informed ML**
 
