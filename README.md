@@ -24,7 +24,7 @@ measured honestly.
 | [tinyserve](https://github.com/Pankaj837/tinyserve) | LLM inference engine from scratch in C++/CUDA for Qwen2.5-0.5B: own GPU kernels, KV cache, int8 weights | 138 tokens/s on a laptop RTX 3050 vs 74 for compiled Hugging Face transformers, with matching greedy tokens |
 | [DiT](https://github.com/Pankaj837/DiT) | Diffusion Transformer trained with Rectified Flow on CIFAR-10, class-conditional with CFG | Found and fixed a silent adaLN-Zero init bug, then retrained: FID 174.6 → 38.7 at 50 steps, 46.5 at 8 steps |
 | [mmdit-rectified-flow](https://github.com/Pankaj837/mmdit-rectified-flow) | Text-to-image latent **MMDiT** (SD3-style) + Rectified Flow, frozen SD-VAE and CLIP | Diagnostics that separate broken conditioning, too little data and memorized training images |
-| [SOS_CLIP](https://github.com/Pankaj837/SOS_CLIP) | CLIP-style image–text retrieval (ResNet18 + DistilBERT) on Flickr30k | Four variants compared; hard-negative InfoNCE scored highest on every Recall@K (with 3 extra epochs, on training images) |
+| [SOS_CLIP](https://github.com/Pankaj837/SOS_CLIP) | CLIP-style image–text retrieval (ResNet18 + DistilBERT) on Flickr30k | Four variants compared; on 1,000 unseen images (3 seeds) fine-tuning doubles a frozen backbone's R@1, and hard negatives add nothing over equal extra training |
 | [gpt-from-scratch](https://github.com/Pankaj837/gpt-from-scratch) | MiniGPT written from scratch in PyTorch, plus NLP and MNIST groundwork | Held-out loss 1.52 nats per character on Tiny Shakespeare, vs 1.67 for a character-count model |
 
 **Scientific & physics-informed ML**
@@ -58,7 +58,7 @@ measured honestly.
 |---|---|
 | [ChessBot](https://github.com/Pankaj837/ChessBot) | Pure-Python chess engine (alpha-beta + PVS, transposition table, tapered eval) that stays legal under rule variants; every change accepted only via SPRT A/B matches |
 | [AlphabetLauncher](https://github.com/Pankaj837/AlphabetLauncher) | Minimal Android home screen in Kotlin + Jetpack Compose with a curved, finger-following A–Z app index |
-| [ml-nlp-foundations](https://github.com/Pankaj837/ml-nlp-foundations) | My ML/NLP groundwork: TF-IDF by hand, GloVe features, fine-tuning BERT and GPT-2 |
+| [ml-nlp-foundations](https://github.com/Pankaj837/ml-nlp-foundations) | My ML/NLP groundwork: TF-IDF by hand, GloVe features, fine-tuning BERT (91.2% on IMDb) and GPT-2 |
 
 ---
 
