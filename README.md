@@ -33,7 +33,7 @@ measured honestly.
 |---|---|---|
 | [SOC_PINNs](https://github.com/Pankaj837/SOC_PINNs) | PINNs from autograd basics to inverse problems | Burgers' viscosity from 200 points: 0.01 % error on clean data, about 7 % at 5 % noise (mean of 8 seeds) |
 | [squad1-pinn](https://github.com/Pankaj837/squad1-pinn) | Installable package for physics-constrained generative design: conditioning, DiT generation, hard-constraint projection, PINN training (team project) | Gauss-Newton projection that reports the physics residual reached for each design |
-| [pump_knowledge_layer](https://github.com/Pankaj837/pump_knowledge_layer) | Centrifugal-pump failure ontology, NetworkX causal graph, physics-based `diagnose_fault()` and GraphRAG grounding for LLM reports | Traceable root-cause diagnosis across 13 fault scenarios |
+| [pump_knowledge_layer](https://github.com/Pankaj837/pump_knowledge_layer) | Centrifugal-pump failure ontology, NetworkX causal graph, physics-based `diagnose_fault()` and GraphRAG grounding for LLM reports | Traceable root-cause diagnosis across 13 fault scenarios, and a failed flow sensor flagged instead of misdiagnosed |
 
 **Applied ML & data science**
 
