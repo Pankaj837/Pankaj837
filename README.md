@@ -1,8 +1,8 @@
 ## Hi, I'm Pankaj Gurjar 
 
 **Chemical Engineering undergrad at IIT Bombay** who builds machine-learning systems from first principles:
-diffusion and flow-matching transformers, language models, physics-informed neural networks, and applied ML that is
-measured honestly.
+diffusion and flow-matching transformers, language models, physics-informed neural networks, and applied ML
+checked on held-out data.
 
 - **Generative models & LLMs:** Rectified Flow DiT / MMDiT trained from scratch, a decoder-only LLM stack with GQA
   and YaRN context extension
@@ -10,7 +10,7 @@ measured honestly.
   graphs for equipment diagnosis
 - **Applied ML:** multimodal plagiarism and AI-text detection, anomaly detection, TTS frontends, quant research
 - I care about reproducibility: resumable training, verified results, and write-ups that report what didn't work.
-  Every project here has automated tests or checks running in CI, and documents its known limitations.
+  Every project here has tests or checks running in CI and lists its known limitations.
 
 ---
 
@@ -21,7 +21,7 @@ measured honestly.
 | Project | What it is | Highlight |
 |---|---|---|
 | [LLM](https://github.com/Pankaj837/LLM) | Decoder-only LM stack from scratch: grouped-query attention + KV cache, RoPE with Dynamic NTK / YaRN, byte-level BPE tokenizer, trainer, conditional reward model (team project) | C++/Python tokenizer parity, component-by-component verification |
-| [tinyserve](https://github.com/Pankaj837/tinyserve) | LLM inference engine from scratch in C++/CUDA for Qwen2.5-0.5B: own GPU kernels, KV cache, int8 weights | 138 tokens/s on a laptop RTX 3050 vs 74 for compiled Hugging Face transformers, with matching greedy tokens |
+| [tinyserve](https://github.com/Pankaj837/tinyserve) | LLM inference engine from scratch in C++/CUDA for Qwen2.5-0.5B: own GPU kernels, KV cache, int8 weights | 142 tokens/s on a laptop RTX 3050 vs 75 for compiled Hugging Face transformers, with matching greedy tokens |
 | [DiT](https://github.com/Pankaj837/DiT) | Diffusion Transformer trained with Rectified Flow on CIFAR-10, class-conditional with CFG | Found and fixed a silent adaLN-Zero init bug, then retrained: FID 174.6 → 38.7 at 50 steps, 46.5 at 8 steps |
 | [mmdit-rectified-flow](https://github.com/Pankaj837/mmdit-rectified-flow) | Text-to-image latent **MMDiT** (SD3-style) + Rectified Flow, frozen SD-VAE and CLIP | Diagnostics that separate broken conditioning, too little data and memorized training images |
 | [SOS_CLIP](https://github.com/Pankaj837/SOS_CLIP) | CLIP-style image–text retrieval (ResNet18 + DistilBERT) on Flickr30k | Four variants compared; on 1,000 unseen images (3 seeds) a better training recipe lifts R@1 from 38.8% to 46.2%, while hard negatives add nothing over equal extra training |
