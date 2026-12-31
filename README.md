@@ -22,8 +22,8 @@ checked on held-out data.
 |---|---|---|
 | [LLM](https://github.com/Pankaj837/LLM) | Decoder-only LM stack from scratch: grouped-query attention + KV cache, RoPE with Dynamic NTK / YaRN, byte-level BPE tokenizer, trainer, conditional reward model (team project) | C++/Python tokenizer parity, component-by-component verification |
 | [tinyserve](https://github.com/Pankaj837/tinyserve) | LLM inference engine from scratch in C++/CUDA for Qwen2.5-0.5B: own GPU kernels, KV cache, int8 weights | 142 tokens/s on a laptop RTX 3050 vs 75 for compiled Hugging Face transformers, with matching greedy tokens |
-| [DiT](https://github.com/Pankaj837/DiT) | Diffusion Transformer trained with Rectified Flow on CIFAR-10, class-conditional with CFG | Found and fixed a silent adaLN-Zero init bug, then retrained: FID 174.6 → 38.7 at 50 steps, 46.5 at 8 steps |
-| [mmdit-rectified-flow](https://github.com/Pankaj837/mmdit-rectified-flow) | Text-to-image latent **MMDiT** (SD3-style) + Rectified Flow, frozen SD-VAE and CLIP | Diagnostics that separate broken conditioning, too little data and memorized training images |
+| [DiT](https://github.com/Pankaj837/DiT) | Diffusion Transformer trained with Rectified Flow on CIFAR-10, class-conditional with CFG | Found and fixed initialization and weight-averaging bugs, then retrained: FID 174.6 → 38.7 at 50 steps, 46.5 at 8 steps (5k samples) |
+| [mmdit-rectified-flow](https://github.com/Pankaj837/mmdit-rectified-flow) | Text-to-image latent **MMDiT** (SD3-style) + Rectified Flow, frozen SD-VAE and CLIP | Shows that the model memorizes captions it has seen, and that on new ones its CLIP-score is halfway between random and real images |
 | [SOS_CLIP](https://github.com/Pankaj837/SOS_CLIP) | CLIP-style image–text retrieval (ResNet18 + DistilBERT) on Flickr30k | Four variants compared; on 1,000 unseen images (3 seeds) a better training recipe lifts R@1 from 38.8% to 46.2%, while hard negatives add nothing over equal extra training |
 | [gpt-from-scratch](https://github.com/Pankaj837/gpt-from-scratch) | MiniGPT written from scratch in PyTorch, plus NLP and MNIST groundwork | Held-out loss 1.52 nats per character on Tiny Shakespeare, vs 1.67 for a character-count model |
 
@@ -39,8 +39,8 @@ checked on held-out data.
 
 | Project | What it is | Highlight |
 |---|---|---|
-| [multimodal-integrity-engine](https://github.com/Pankaj837/multimodal-integrity-engine) | Plagiarism and AI-text detection across PDF, DOCX and video, including cross-modal copying | Pair detection P = R = 1.00; AI-text ROC-AUC 0.94 |
-| [plantguard](https://github.com/Pankaj837/plantguard) | Fault detection, diagnosis and root-cause hints for a chemical plant (Tennessee Eastman simulation benchmark) | 98.1 % of faulty samples flagged at about 1 % false alarms, vs 85.8 % for plain PCA |
+| [multimodal-integrity-engine](https://github.com/Pankaj837/multimodal-integrity-engine) | Plagiarism and AI-text detection across PDF, DOCX and video, including cross-modal copying | Finds all 3 planted copies among 78 pairs with no false alarm; AI-text ROC-AUC 0.94 on 54 short texts |
+| [plantguard](https://github.com/Pankaj837/plantguard) | Fault detection, diagnosis and root-cause hints for a chemical plant (Tennessee Eastman simulation benchmark) | 98.1 % of faulty samples flagged at about 1 % false alarms, vs 95.6 % for dynamic PCA with the same smoothing |
 | [daa-process-monitoring](https://github.com/Pankaj837/daa-process-monitoring) | Fault detection, causal graph learning and root-cause analysis on a simulated diacetone alcohol plant | Right root unit for 99.1 % of detected steps over 50 hold-out noise seeds, vs 73.9 % without the causal graph |
 | [gridcast](https://github.com/Pankaj837/gridcast) | Day-ahead load and solar forecasting on German grid data, with battery planning from the forecasts | Load forecast error 2.64 % MAPE vs 2.93 % for the official grid-operator forecast |
 | [24B0328-tts-bootcamp](https://github.com/Pankaj837/24B0328-tts-bootcamp) | Hindi / Hinglish TTS: text normalization and English-to-Devanagari transliteration for IndicF5 | Validation CER down 73 %, 1.89× faster synthesis |
